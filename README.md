@@ -7,6 +7,6 @@ detects contextual modelling issues, automatically preprocesses mixed
 data and compares classification or regression baselines.
 
 - [Live Application](https://contextlens-ana.streamlit.app/)
-- [Source Code](PASTE-GITHUB-REPOSITORY-LINK)
+- [Source Code](https://github.com/anam152/contextlens)
 
 **Technologies:** Python, Streamlit, Pandas, NumPy and Scikit-learn

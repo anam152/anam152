@@ -1,3 +1,16 @@
+##Online Tutoring
+
+I offer one-to-one Computer Science lessons through Preply in:
+
+* Python and C programming
+* Artificial Intelligence and Machine Learning
+* Data Structures and Algorithms
+* Compiler Design
+* Microprocessors
+* Programming assignments and project guidance
+
+[View my Preply tutor profile](https://preply.in/ANAM6EN39348654102?ts=17857621)
+
 ## Featured Project
 
 ### ContextLens — Context-Aware Machine Learning Explorer
